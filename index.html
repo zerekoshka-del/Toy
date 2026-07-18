@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="kk" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Шолпан 60 жас & Ернұр Сүндет той | Салтанатты Шақыру</title>
+    
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for Premium Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Great+Vibes&family=Montserrat:wght@200;300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        display: ['"Playfair Display"', 'serif'],
+                        cursive: ['"Great Vibes"', 'cursive'],
+                        sans: ['"Montserrat"', 'sans-serif'],
+                    },
+                    colors: {
+                        gold: {
+                            50: '#fdfbf2',
+                            100: '#fbf5db',
+                            200: '#f5e7ab',
+                            300: '#edd275',
+                            400: '#e3b743',
+                            500: '#d49b22',
+                            600: '#b87918',
+                            700: '#995a16',
+                            800: '#7c4716',
+                            900: '#663b15',
+                        },
+                        pearl: '#FAF9F6',
+                        ivory: '#FFFFF0',
+                        champagne: '#F7E7CE',
+                        sky: '#E0F2FE'
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Smooth Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF9F6;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #edd275;
+            border-radius: 99px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #d49b22;
+        }
+
+        /* Immersive Animations */
+        @keyframes float-gentle {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(0.5deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+        @keyframes float-slow {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-15px) rotate(-0.5deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+        @keyframes shimmer-gold {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        @keyframes spin-very-slow {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        @keyframes glow-pulse {
+            0%, 100% { filter: drop-shadow(0 0 6px rgba(212, 175, 55, 0.2)); opacity: 0.95; }
+            50% { filter: drop-shadow(0 0 15px rgba(212, 175, 55, 0.5)); opacity: 1; }
+        }
+        @keyframes subtle-wind {
+            0%, 100% { transform: scale(1) translate(0px, 0px); }
+            50% { transform: scale(1.02) translate(3px, -3px); }
+        }
+
+        .animate-float { animation: float-gentle 8s ease-in-out infinite; }
+        .animate-float-slow { animation: float-slow 14s ease-in-out infinite; }
+        .animate-spin-slow { animation: spin-very-slow 40s linear infinite; }
+        .animate-glow { animation: glow-pulse 3s ease-in-out infinite; }
+        .animate-wind { animation: subtle-wind 20s ease-in-out infinite; }
+
+        /* Premium Gold Gradient Text */
+        .gold-shimmer-text {
+            background: linear-gradient(120deg, #995a16 0%, #f5e7ab 30%, #d49b22 50%, #FFFFF0 70%, #b87918 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shimmer-gold 6s linear infinite;
+        }
+
+        /* Glassmorphism Styling */
+        .glass-luxury {
+            background: rgba(255, 255, 255, 0.45);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            box-shadow: 0 15px 45px -10px rgba(184, 121, 24, 0.08);
+        }
+
+        .glass-card-premium {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(30px);
+            -webkit-backdrop-filter: blur(30px);
+            border: 1px solid rgba(212, 175, 55, 0.28);
+            box-shadow: 0 25px 60px -15px rgba(165, 120, 42, 0.08);
+            transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .glass-card-premium:hover {
+            transform: translateY(-8px);
+            border-color: rgba(212, 175, 55, 0.5);
+            box-shadow: 0 35px 80px -10px rgba(165, 120, 42, 0.18);
+        }
+
+        /* 3D Envelope Animation Classes */
+        .envelope-perspective {
+            perspective: 1500px;
+        }
+
+        .envelope-wrapper {
+            position: relative;
+            transform-style: preserve-3d;
+            transition: transform 1.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .silk-drape-bg {
+            background: radial-gradient(circle at 10% 20%, rgba(255, 255, 255, 0.95) 0%, rgba(253, 251, 242, 0.8) 50%, rgba(224, 242, 254, 0.15) 100%);
+        }
+
+        /* Traditional Pattern Border Lines */
+        .kazakh-ornament-border {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20' viewBox='0 0 40 20'%3E%3Cpath d='M0,20 Q10,10 20,20 T40,20 M10,15 Q20,5 30,15' fill='none' stroke='%23d49b22' stroke-width='1' opacity='0.35'/%3E%3C/svg%3E");
+            background-repeat: repeat-x;
+        }
+    </style>
+</head>
+<body class="bg-[#FAF9F5] text-[#3A3326] font-sans overflow-x-hidden antialiased">
+
+<!-- Ambient Golden Particle System -->
+<canvas id="ambient-particles" class="fixed top-0 left-0 w-full h-full pointer-events-none z-0"></canvas>
+
+<!-- Subtle Semi-Transparent Silk Drapery Effect in Corners -->
+<div class="fixed inset-0 pointer-events-none z-0 overflow-hidden opacity-30">
+    <div class="absolute -top-20 -left-20 w-[50vw] h-[70vh] silk-drape-bg rounded-full blur-3xl animate-wind"></div>
+    <div class="absolute -bottom-20 -right-20 w-[50vw] h-[70vh] silk-drape-bg rounded-full blur-3xl animate-wind" style="animation-delay: -7s;"></div>
+</div>
+
+<!-- FLOATING MUSIC CONTROLLER -->
+<div class="fixed bottom-8 right-8 z-40">
+    <button id="music-btn" class="w-16 h-16 rounded-full glass-luxury shadow-2xl flex items-center justify-center text-gold-600 hover:text-gold-800 border border-gold-300 hover:scale-110 active:scale-95 transition-all duration-300 animate-glow cursor-pointer" aria-label="Музыка">
+        <i id="music-icon" class="fa-solid fa-music text-xl"></i>
+    </button>
+</div>
+
+
+<!-- MANDATORY OPENING ENVELOPE OVERLAY -->
+<div id="intro-screen" class="fixed inset-0 w-full h-full bg-gradient-to-b from-[#FCFBF8] via-[#FAF7EE] to-[#F5F2E6] flex flex-col items-center justify-center z-50 px-4 transition-all duration-1200 overflow-hidden">
+    <!-- Traditional Shanyrak Ambient Silhouette in Intro background -->
+    <div class="absolute w-[80vw] h-[80vw] max-w-[800px] max-h-[800px] opacity-5 text-gold-600 flex items-center justify-center animate-spin-slow pointer-events-none">
+        <svg class="w-full h-full fill-current" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="50" cy="50" r="28" fill="none" stroke="currentColor" stroke-width="1"/>
+            <path d="M50,5 L50,95 M5,50 L95,50" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M18,18 Q50,40 82,18 M18,82 Q50,60 82,82" fill="none" stroke="currentColor" stroke-width="1"/>
+        </svg>
+    </div>
+
+    <div class="max-w-2xl w-full flex flex-col items-center relative z-10">
+        <!-- Calligraphy instruction to the guest -->
+        <p class="font-serif italic text-gold-700 text-xl md:text-3xl mb-12 tracking-widest text-center animate-pulse">
+            Құрметті қонақ, шақыруды ашу үшін мөрді басыңыз
+        </p>
+
+        <!-- 3D Luxury Envelope Structure -->
+        <div class="envelope-perspective w-full max-w-lg aspect-[4/3] cursor-pointer" onclick="openLuxuryEnvelope()">
+            <div id="envelope-body" class="envelope-wrapper w-full h-full bg-white rounded-xl shadow-[0_30px_70px_rgba(153,90,22,0.18)] border border-gold-200/50 flex items-center justify-center overflow-hidden transition-all duration-1000">
+                
+                <!-- Embossed Border Accent -->
+                <div class="absolute inset-6 border border-dashed border-gold-300/30 rounded-lg"></div>
+
+                <!-- Gold Kazakh Ornaments (Koshkar Muiz Micro-accents in corners) -->
+                <div class="absolute top-10 left-10 w-12 h-12 text-gold-500 opacity-40">
+                    <svg viewBox="0 0 100 100" class="w-full h-full fill-current">
+                        <path d="M0,0 L40,0 C20,20 20,40 0,45 Z"/>
+                    </svg>
+                </div>
+                <div class="absolute top-10 right-10 w-12 h-12 text-gold-500 opacity-40 rotate-90">
+                    <svg viewBox="0 0 100 100" class="w-full h-full fill-current">
+                        <path d="M0,0 L40,0 C20,20 20,40 0,45 Z"/>
+                    </svg>
+                </div>
+                <div class="absolute bottom-10 left-10 w-12 h-12 text-gold-500 opacity-40 -rotate-90">
+                    <svg viewBox="0 0 100 100" class="w-full h-full fill-current">
+                        <path d="M0,0 L40,0 C20,20 20,40 0,45 Z"/>
+                    </svg>
+                </div>
+                <div class="absolute bottom-10 right-10 w-12 h-12 text-gold-500 opacity-40 rotate-180">
+                    <svg viewBox="0 0 100 100" class="w-full h-full fill-current">
+                        <path d="M0,0 L40,0 C20,20 20,40 0,45 Z"/>
+                    </svg>
+                </div>
+
+                <!-- Triangular Envelope Flap Lines representing high-end physical envelope -->
+                <svg class="absolute top-0 left-0 w-full h-full pointer-events-none" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0 0 L200 150 L400 0" stroke="rgba(212, 175, 55, 0.25)" stroke-width="2"/>
+                </svg>
+
+                <!-- THE LUXURY WAX SEAL (Shanyrak Motif) -->
+                <div id="wax-seal" class="absolute w-28 h-28 rounded-full bg-gradient-to-br from-[#d49b22] via-[#f5e7ab] to-[#995a16] shadow-[0_8px_30px_rgba(153,90,22,0.4)] flex items-center justify-center border border-gold-200/40 cursor-pointer transform hover:scale-110 active:scale-95 transition-all duration-300 z-10 animate-glow">
+                    <div class="w-22 h-22 rounded-full border border-gold-100/50 flex items-center justify-center relative overflow-hidden">
+                        <!-- Intricate Shanyrak Design -->
+                        <svg class="w-14 h-14 text-gold-100 fill-current" viewBox="0 0 100 100">
+                            <circle cx="50" cy="50" r="32" fill="none" stroke="currentColor" stroke-width="3"/>
+                            <path d="M50,18 L50,82 M18,50 L82,50" stroke="currentColor" stroke-width="3"/>
+                            <path d="M27,27 Q50,42 73,27 M27,73 Q50,58 73,73" fill="none" stroke="currentColor" stroke-width="3"/>
+                            <circle cx="50" cy="50" r="7" fill="currentColor"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <p class="font-sans text-xs uppercase tracking-[0.35em] text-gold-600 mt-12 text-center font-semibold">
+            ТОЙ ИЕЛЕРІ: НҰРЖАН & ИНДИРА
+        </p>
+    </div>
+</div>
+
+
+<!-- MAIN WEBSITE CANVAS (Hidden initially, revealed elegantly) -->
+<div id="main-content" class="relative z-10 hidden opacity-0 transition-opacity duration-1500">
+    
+    <!-- Header Scenery with very soft semi-transparent traditional landscape -->
+    <div class="absolute inset-0 max-h-[140vh] overflow-hidden pointer-events-none opacity-20 z-0">
+        <svg class="w-full h-full min-w-[1200px]" viewBox="0 0 1440 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Delicate Golden Mountains & Steppe Silhouette -->
+            <path d="M-100,550 Q100,450 350,500 T850,420 T1350,480 Q1500,500 1600,550 L1600,800 L-100,800 Z" fill="url(#landscape-grad-1)"/>
+            <path d="M-50,600 Q200,510 500,560 T1100,480 Q1300,500 1500,600 L1500,800 L-50,800 Z" fill="url(#landscape-grad-2)"/>
+            
+            <!-- Traditional Flying Eagles / Birds -->
+            <g fill="#b87918" opacity="0.3">
+                <path d="M120,150 Q125,142 135,145 Q128,148 120,150 Z" />
+                <path d="M135,145 Q145,142 150,150 Q142,148 135,145 Z" />
+                
+                <path d="M850,220 Q854,214 862,216 Q856,218 850,220 Z" transform="scale(0.8) translate(50, 50)" />
+                <path d="M862,216 Q870,214 874,220 Q868,218 862,216 Z" transform="scale(0.8) translate(50, 50)" />
+            </g>
+
+            <defs>
+                <linearGradient id="landscape-grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#FAF0E6" stop-opacity="0.5"/>
+                    <stop offset="100%" stop-color="#edd275" stop-opacity="0.1"/>
+                </linearGradient>
+                <linearGradient id="landscape-grad-2" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+                    <stop offset="100%" stop-color="#d49b22" stop-opacity="0.08"/>
+                </linearGradient>
+            </defs>
+        </svg>
+    </div>
+
+    <!-- MAIN HERO HEADER -->
+    <header class="min-h-screen flex flex-col justify-between pt-24 pb-16 px-4 relative z-10 overflow-hidden">
+        
+        <!-- Elegant top geometric / ribbon ornament border -->
+        <div class="absolute top-0 inset-x-0 flex justify-center py-6 pointer-events-none opacity-50">
+            <svg class="w-96 text-gold-500 fill-current" viewBox="0 0 300 50">
+                <path d="M0,25 Q75,45 150,25 T300,25" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                <circle cx="150" cy="25" r="15" fill="#FAF9F5" stroke="currentColor" stroke-width="1.5"/>
+                <!-- Shanyrak mini symbol inside top ring -->
+                <circle cx="150" cy="25" r="9" fill="none" stroke="currentColor" stroke-width="1"/>
+                <path d="M141,25 L159,25 M150,16 L150,34" stroke="currentColor" stroke-width="1"/>
+            </svg>
+        </div>
+
+        <div class="max-w-5xl mx-auto text-center my-auto relative z-10">
+            <span class="text-xs uppercase tracking-[0.4em] text-gold-600 block mb-6 font-sans font-semibold">САЛТАНАТТЫ ШАҚЫРУ</span>
+            
+            <div class="space-y-4">
+                <h1 class="font-serif text-6xl md:text-9xl tracking-wider text-gold-700 font-medium animate-float">
+                    60 ЖАС
+                </h1>
+                
+                <!-- Luxury Gold Divider with Traditional Accent -->
+                <div class="flex items-center justify-center my-10 max-w-lg mx-auto">
+                    <div class="h-[1.5px] bg-gradient-to-r from-transparent via-gold-400 to-transparent flex-1"></div>
+                    <div class="mx-6 text-gold-600 flex items-center">
+                        <svg class="w-12 h-12 fill-current animate-pulse" viewBox="0 0 100 100">
+                            <path d="M50,10 C40,32 32,40 10,50 C32,60 40,68 50,90 C60,68 68,60 90,50 C68,40 60,32 50,10 Z"/>
+                            <circle cx="50" cy="50" r="8" fill="#FAF9F5"/>
+                        </svg>
+                    </div>
+                    <div class="h-[1.5px] bg-gradient-to-r from-transparent via-gold-400 to-transparent flex-1"></div>
+                </div>
+
+                <p class="font-serif italic text-2xl md:text-4xl text-gold-800 tracking-wide">
+                    Ақ батамен – асыл мереке
+                </p>
+
+                <h2 class="font-serif text-4xl md:text-7xl tracking-[0.2em] text-gold-700 font-light mt-6">
+                    СҮНДЕТ ТОЙ
+                </h2>
+            </div>
+
+
+            <!-- PREMIUM DIGITAL WATERCOLOR ILLUSTRATION -->
+            <div class="my-16 max-w-lg mx-auto relative animate-float-slow">
+                <!-- Double Arch Frame Overlay -->
+                <div class="absolute -inset-8 rounded-t-full border border-gold-300/30 pointer-events-none"></div>
+                <div class="absolute -inset-4 rounded-t-full border border-gold-400/15 pointer-events-none"></div>
+
+                <div class="w-full bg-gradient-to-b from-white via-[#FCFAF5] to-[#FAF6EE] rounded-t-full overflow-hidden p-6 border border-gold-300/30 shadow-2xl">
+                    <svg viewBox="0 0 400 500" class="w-full h-auto rounded-t-full" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="watercolorSky" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="#E2F1FC" stop-opacity="0.9"/>
+                                <stop offset="65%" stop-color="#FFF0F5" stop-opacity="0.8"/>
+                                <stop offset="100%" stop-color="#FAF6EE" stop-opacity="1"/>
+                            </linearGradient>
+                            <radialGradient id="sunlightGlow" cx="50%" cy="35%" r="65%">
+                                <stop offset="0%" stop-color="#FFF3C4" stop-opacity="0.9"/>
+                                <stop offset="100%" stop-color="#FAF6EE" stop-opacity="0"/>
+                            </radialGradient>
+                            <linearGradient id="shapanGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#FFFFFF"/>
+                                <stop offset="45%" stop-color="#FCEBB3"/>
+                                <stop offset="100%" stop-color="#d49b22"/>
+                            </linearGradient>
+                            <linearGradient id="velvetRed" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="#B22222"/>
+                                <stop offset="100%" stop-color="#800000"/>
+                            </linearGradient>
+                        </defs>
+
+                        <!-- Background sky, glow and soft clouds -->
+                        <rect width="400" height="500" fill="url(#watercolorSky)"/>
+                        <circle cx="200" cy="180" r="160" fill="url(#sunlightGlow)"/>
+
+                        <!-- Watercolor Steppe hills in background -->
+                        <path d="M-50,420 Q50,330 180,380 T380,355 Q420,365 480,420 L480,500 L-50,500 Z" fill="#E8D9C5" opacity="0.5"/>
+                        <path d="M-20,440 Q100,370 230,410 T450,385 L450,500 L-20,500 Z" fill="#D3C0A8" opacity="0.4"/>
+
+                        <!-- Elegant Floral Kazakh Arch with white roses and blue hydrangeas -->
+                        <path d="M70,500 L70,240 A130,130 0 0,1 330,240 L330,500" stroke="url(#shapanGold)" stroke-width="4" fill="none" opacity="0.85"/>
+                        
+                        <!-- Arch White Flower arrangements -->
+                        <g opacity="0.9">
+                            <!-- Top rose -->
+                            <circle cx="200" cy="110" r="18" fill="#FFFFFF" stroke="#E3B743" stroke-width="1.5"/>
+                            <circle cx="200" cy="110" r="10" fill="#FFE2EC" />
+                            <circle cx="185" cy="118" r="8" fill="#FFFFFF" opacity="0.8"/>
+                            <circle cx="215" cy="118" r="8" fill="#FFFFFF" opacity="0.8"/>
+                            <!-- Left Rose clusters -->
+                            <circle cx="70" cy="240" r="15" fill="#FFF8FA" stroke="#E3B743" stroke-width="1"/>
+                            <circle cx="70" cy="240" r="8" fill="#FFC0CB" />
+                            <circle cx="60" cy="250" r="12" fill="#E0F2FE" stroke="#93C5FD" stroke-width="1"/>
+                            <!-- Right Rose clusters -->
+                            <circle cx="330" cy="240" r="15" fill="#FFF8FA" stroke="#E3B743" stroke-width="1"/>
+                            <circle cx="330" cy="240" r="8" fill="#FFC0CB" />
+                            <circle cx="340" cy="250" r="12" fill="#E0F2FE" stroke="#93C5FD" stroke-width="1"/>
+                        </g>
+
+                        <!-- GRANDMOTHER SILHOUETTE (Elegant Traditional Dress, back view) -->
+                        <g transform="translate(105, 200)">
+                            <!-- Shadow -->
+                            <ellipse cx="45" cy="260" rx="35" ry="10" fill="#3a3326" opacity="0.12"/>
+                            <!-- Inner white flowing dress -->
+                            <path d="M8,260 L32,120 L52,120 L76,260 Z" fill="#FAF9F6" stroke="#E3B743" stroke-width="0.8"/>
+                            <!-- Velvet Camisole (Қамзол) with luxury red shading -->
+                            <path d="M16,130 L32,65 C32,65 18,35 38,35 C58,35 52,65 52,65 L68,130 Z" fill="url(#velvetRed)"/>
+                            <path d="M14,135 L26,67 M70,135 L58,67" stroke="url(#shapanGold)" stroke-width="1.5"/>
+                            <!-- White Traditional Headwear (Kimeshek, pure white and silver/gold accents) -->
+                            <path d="M26,30 Q16,47 24,78 Q37,88 50,78 Q57,47 48,30 Z" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.5"/>
+                            <path d="M24,40 L12,110 C12,125 34,145 42,130 L50,78 Z" fill="#F8FAFC"/>
+                            <path d="M50,40 L62,110 C62,125 40,145 42,130 L24,78 Z" fill="#F1F5F9"/>
+                            <!-- Kimeshek gold crown trim -->
+                            <path d="M26,30 Q37,16 48,30" stroke="#E3B743" stroke-width="2" fill="none"/>
+                        </g>
+
+                        <!-- LITTLE BOY SILHOUETTE (Standing proudly, holding hands, back view) -->
+                        <g transform="translate(225, 295)">
+                            <!-- Shadow -->
+                            <ellipse cx="25" cy="165" rx="20" ry="6" fill="#3a3326" opacity="0.12"/>
+                            <!-- Royal Shapan (White and Gold) -->
+                            <path d="M8,160 L18,70 L34,70 L44,160 Z" fill="url(#shapanGold)" stroke="#b87918" stroke-width="0.5"/>
+                            <path d="M18,70 L26,160 M34,70 L26,160" stroke="#FFFFFF" stroke-width="1.5"/>
+                            <!-- Soft trousers peek -->
+                            <rect x="14" y="152" width="7" height="15" fill="#3B82F6" rx="1.5"/>
+                            <rect x="28" y="152" width="7" height="15" fill="#3B82F6" rx="1.5"/>
+                            <!-- Kazakh Traditional Hat (Taqiya) -->
+                            <path d="M16,52 C16,34 34,34 34,52 Z" fill="url(#shapanGold)"/>
+                            <!-- Red band on taqiya -->
+                            <path d="M16,48 Q25,51 34,48" stroke="#B91C1C" stroke-width="2.5" fill="none"/>
+                            <!-- Feather (Үкі) on top representing pure protection and blessing -->
+                            <path d="M25,45 Q22,25 25,18 Q28,25 25,45" fill="#FFFFFF" stroke="#E3B743" stroke-width="0.5"/>
+                        </g>
+
+                        <!-- Connection - Holding hands indicator -->
+                        <path d="M195,355 Q212,365 228,355" stroke="#B87918" stroke-width="2" fill="none" stroke-dasharray="3,3" opacity="0.75"/>
+
+                        <!-- Sparkling gold dots inside illustration -->
+                        <g fill="#E3B743">
+                            <circle cx="80" cy="100" r="3" class="animate-pulse"/>
+                            <circle cx="320" cy="80" r="2" class="animate-pulse"/>
+                            <circle cx="120" cy="400" r="2.5" class="animate-pulse"/>
+                            <circle cx="280" cy="410" r="3" class="animate-pulse"/>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Warm introductory calligraphy with luxury text styling -->
+            <div class="max-w-3xl mx-auto px-4 mt-6">
+                <p class="font-serif italic text-xl md:text-2xl text-[#6E6450] leading-relaxed mb-6">
+                    Құрметті ағайын-туыс, құда-жекжат, дос-жаран!
+                </p>
+                <p class="font-sans font-light text-[#50493A] leading-loose text-base md:text-lg mb-12 max-w-2xl mx-auto">
+                    Сіздерді аяулы анамыздың 60 жас мерейтойы мен сүйікті ұлымыздың сүндет тойына арналған ақ дастарханымыздың қадірлі қонағы болуға шын жүректен шақырамыз.
+                </p>
+            </div>
+
+            <!-- Interactive Premium Scroll Trigger Button -->
+            <button onclick="revealCelebrationNames()" class="inline-flex items-center gap-4 px-10 py-5 bg-gradient-to-r from-gold-700 via-gold-500 to-gold-700 hover:from-gold-800 hover:to-gold-800 text-white font-sans text-xs tracking-[0.25em] uppercase rounded-full shadow-[0_8px_30px_rgba(212,175,55,0.35)] hover:shadow-[0_12px_45px_rgba(212,175,55,0.6)] transition-all duration-300 hover:-translate-y-1 transform active:translate-y-0 font-semibold cursor-pointer">
+                <span>✨ Шақыруды ашу</span>
+                <i class="fa-solid fa-chevron-down animate-bounce text-xs"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- CELEBRATION NAMES SECTION -->
+    <section id="celebration-details" class="py-32 px-4 max-w-5xl mx-auto text-center relative z-10">
+        <div class="glass-card-premium p-12 md:p-24 rounded-3xl relative overflow-hidden border border-gold-300/30">
+            <!-- Kazakh Traditional Borders inside Card -->
+            <div class="absolute top-0 left-0 w-full h-4 kazakh-ornament-border"></div>
+            <div class="absolute bottom-0 left-0 w-full h-4 kazakh-ornament-border rotate-180"></div>
+
+            <!-- Shanyrak Background watermark in the card -->
+            <div class="absolute inset-0 flex items-center justify-center opacity-5 pointer-events-none">
+                <svg class="w-96 h-96 text-gold-600 fill-current animate-spin-slow" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="45" stroke="currentColor" stroke-width="1" fill="none"/>
+                    <path d="M50,5 L50,95 M5,50 L95,50" stroke="currentColor" stroke-width="1"/>
+                </svg>
+            </div>
+
+            <!-- Sholpan's Segment -->
+            <div class="mb-14 relative z-10">
+                <span class="text-xs uppercase tracking-[0.3em] text-gold-600 font-sans font-semibold">МЕРЕЙТОЙ ИЕСІ</span>
+                <h3 class="font-cursive text-7xl md:text-9xl text-gold-600 my-6">Шолпан</h3>
+                <p class="font-serif text-2xl md:text-3xl text-gold-800 tracking-widest font-light uppercase">60 жас мерейтойы</p>
+            </div>
+
+            <!-- Beautiful Intersecting Traditional Kazakh Gold Ornament -->
+            <div class="flex items-center justify-center my-14 max-w-sm mx-auto relative z-10">
+                <div class="h-[1px] bg-gradient-to-r from-transparent via-gold-400 to-transparent flex-1"></div>
+                <div class="mx-6 text-gold-500">
+                    <svg class="w-16 h-16 fill-current" viewBox="0 0 100 100">
+                        <path d="M50,25 C35,5 10,20 25,40 C35,50 45,40 50,30 C55,40 65,50 75,40 C90,20 65,5 50,25 Z"/>
+                        <path d="M50,30 C40,50 10,65 30,80 C45,90 50,75 50,65 C50,75 55,90 70,80 C90,65 60,50 50,30 Z" opacity="0.8"/>
+                    </svg>
+                </div>
+                <div class="h-[1px] bg-gradient-to-r from-transparent via-gold-400 to-transparent flex-1"></div>
+            </div>
+
+            <!-- Center Emotional Quote -->
+            <p class="font-serif italic text-xl md:text-3xl text-gold-800 leading-relaxed max-w-2xl mx-auto py-12 my-12 border-t border-b border-gold-200/50 relative z-10">
+                «Қуанышымызды бірге бөлісіп, ақ тілектеріңіз бен ақ баталарыңызды арнасаңыздар, біз үшін үлкен мәртебе.»
+            </p>
+
+            <!-- Yernur's Segment -->
+            <div class="mt-14 relative z-10">
+                <span class="text-xs uppercase tracking-[0.3em] text-gold-600 font-sans font-semibold">СҮНДЕТ ТОЙ ИЕСІ</span>
+                <h3 class="font-cursive text-7xl md:text-9xl text-gold-600 my-6">Ернұр</h3>
+                <p class="font-serif text-2xl md:text-3xl text-gold-800 tracking-widest font-light uppercase">Сүндет той</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- REAL-TIME COUNTDOWN TIMER -->
+    <section class="py-24 bg-gradient-to-b from-transparent via-gold-50/10 to-transparent px-4 relative z-10">
+        <div class="max-w-4xl mx-auto text-center">
+            <h4 class="font-serif text-3xl md:text-5xl text-gold-800 mb-4">Мерекеге дейін қалды</h4>
+            <p class="text-xs uppercase tracking-[0.25em] text-gold-600 font-sans mb-12 font-semibold">22 Тамыз 2026 • 19:00 (Asia/Almaty)</p>
+
+            <!-- Glowing Luxury Glass Countdown Grid -->
+            <div id="timer-hud" class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto">
+                <!-- Days Card -->
+                <div class="glass-card-premium p-8 rounded-2xl border border-gold-300/30">
+                    <span id="days-box" class="block font-serif text-5xl md:text-6xl text-gold-600 font-medium tracking-tight">00</span>
+                    <span class="text-xs uppercase tracking-[0.15em] text-[#81755C] font-sans mt-3 block font-semibold">Күн</span>
+                </div>
+                <!-- Hours Card -->
+                <div class="glass-card-premium p-8 rounded-2xl border border-gold-300/30">
+                    <span id="hours-box" class="block font-serif text-5xl md:text-6xl text-gold-600 font-medium tracking-tight">00</span>
+                    <span class="text-xs uppercase tracking-[0.15em] text-[#81755C] font-sans mt-3 block font-semibold">Сағат</span>
+                </div>
+                <!-- Minutes Card -->
+                <div class="glass-card-premium p-8 rounded-2xl border border-gold-300/30">
+                    <span id="minutes-box" class="block font-serif text-5xl md:text-6xl text-gold-600 font-medium tracking-tight">00</span>
+                    <span class="text-xs uppercase tracking-[0.15em] text-[#81755C] font-sans mt-3 block font-semibold">Минут</span>
+                </div>
+                <!-- Seconds Card -->
+                <div class="glass-card-premium p-8 rounded-2xl border border-gold-300/30">
+                    <span id="seconds-box" class="block font-serif text-5xl md:text-6xl text-gold-600 font-medium tracking-tight">00</span>
+                    <span class="text-xs uppercase tracking-[0.15em] text-[#81755C] font-sans mt-3 block font-semibold">Секунд</span>
+                </div>
+            </div>
+
+            <!-- Automated Completion Banner -->
+            <div id="started-announcement" class="hidden glass-luxury p-12 rounded-3xl max-w-xl mx-auto border-2 border-gold-400 shadow-3xl animate-bounce">
+                <h5 class="font-serif text-3xl md:text-5xl text-gold-700 font-bold mb-4">🎉 Қош келдіңіздер!</h5>
+                <p class="font-sans text-gold-600 text-xl uppercase tracking-widest font-semibold">Тойымыз басталды!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- LUXURY INVITATION GLASS CARD -->
+    <section class="py-24 px-4 relative z-10">
+        <div class="max-w-4xl mx-auto glass-card-premium p-12 md:p-24 rounded-3xl text-center relative overflow-hidden border border-gold-300/30">
+            <!-- Ornamental Border Frames in corners -->
+            <div class="absolute top-8 left-8 w-12 h-12 text-gold-400 opacity-40">
+                <svg viewBox="0 0 100 100" class="w-full h-full fill-current"><path d="M0,0 L35,0 C15,15 15,30 0,35 Z"/></svg>
+            </div>
+            <div class="absolute top-8 right-8 w-12 h-12 text-gold-400 opacity-40 rotate-90">
+                <svg viewBox="0 0 100 100" class="w-full h-full fill-current"><path d="M0,0 L35,0 C15,15 15,30 0,35 Z"/></svg>
+            </div>
+            <div class="absolute bottom-8 left-8 w-12 h-12 text-gold-400 opacity-40 -rotate-90">
+                <svg viewBox="0 0 100 100" class="w-full h-full fill-current"><path d="M0,0 L35,0 C15,15 15,30 0,35 Z"/></svg>
+            </div>
+            <div class="absolute bottom-8 right-8 w-12 h-12 text-gold-400 opacity-40 rotate-180">
+                <svg viewBox="0 0 100 100" class="w-full h-full fill-current"><path d="M0,0 L35,0 C15,15 15,30 0,35 Z"/></svg>
+            </div>
+
+            <div class="relative z-10 space-y-8">
+                <div class="text-gold-500 mb-6 flex justify-center">
+                    <svg class="w-24 h-24 fill-current animate-pulse" viewBox="0 0 100 100">
+                        <path d="M50,15 C40,30 30,40 15,50 C30,60 40,70 50,85 C60,70 70,60 85,50 C70,40 60,30 50,15 Z" />
+                    </svg>
+                </div>
+                <h4 class="font-serif text-3xl md:text-5xl text-gold-800">Құрметті қонақтар!</h4>
+                <p class="font-serif italic text-2xl md:text-4xl text-[#5E5440] leading-relaxed max-w-2xl mx-auto">
+                    «Қуанышымызға ортақ болып, ақ баталарыңызды арнауға шақырамыз. Сіздердің келулеріңіз – біздің мерекеміздің ең үлкен қуанышы.»
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- EVENT LOCATION INFORMATION -->
+    <section id="event-map-hub" class="py-24 bg-[#FAF7F0]/40 px-4 relative z-10 overflow-hidden">
+        
+        <!-- Glowing traditional lanterns for backdrop depth -->
+        <div class="absolute top-16 left-12 w-20 h-20 text-gold-400 opacity-25 hidden lg:block">
+            <svg class="w-full h-full fill-current animate-float" viewBox="0 0 100 100">
+                <path d="M50,5 L40,25 L60,25 Z M30,25 L70,25 L70,75 L30,75 Z M35,75 L65,75 L50,95 Z"/>
+                <circle cx="50" cy="50" r="10" fill="#FFF"/>
+            </svg>
+        </div>
+        <div class="absolute top-16 right-12 w-20 h-20 text-gold-400 opacity-25 hidden lg:block" style="animation-delay: -4s;">
+            <svg class="w-full h-full fill-current animate-float" viewBox="0 0 100 100">
+                <path d="M50,5 L40,25 L60,25 Z M30,25 L70,25 L70,75 L30,75 Z M35,75 L65,75 L50,95 Z"/>
+                <circle cx="50" cy="50" r="10" fill="#FFF"/>
+            </svg>
+        </div>
+
+        <div class="max-w-5xl mx-auto">
+            <h4 class="font-serif text-4xl md:text-6xl text-center text-gold-800 mb-20">Салтанат Сағаты мен Орны</h4>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Date Card -->
+                <div class="glass-card-premium p-12 rounded-2xl text-center flex flex-col items-center justify-between min-h-[300px]">
+                    <div class="w-16 h-16 rounded-full bg-gold-100 flex items-center justify-center text-gold-600 mb-8 shadow-inner relative">
+                        <i class="fa-regular fa-calendar-days text-3xl"></i>
+                    </div>
+                    <div>
+                        <span class="text-xs uppercase tracking-[0.25em] text-gold-500 font-sans block mb-4 font-bold">Күні</span>
+                        <p class="font-serif text-4xl text-gold-800 font-medium">22 Тамыз</p>
+                        <p class="font-sans text-sm text-[#736854] mt-2 font-semibold">2026 жыл</p>
+                    </div>
+                    <div class="w-20 h-[2px] bg-gold-300 mt-8"></div>
+                </div>
+
+                <!-- Time Card -->
+                <div class="glass-card-premium p-12 rounded-2xl text-center flex flex-col items-center justify-between min-h-[300px]">
+                    <div class="w-16 h-16 rounded-full bg-gold-100 flex items-center justify-center text-gold-600 mb-8 shadow-inner">
+                        <i class="fa-regular fa-clock text-3xl"></i>
+                    </div>
+                    <div>
+                        <span class="text-xs uppercase tracking-[0.25em] text-gold-500 font-sans block mb-4 font-bold">Уақыты</span>
+                        <p class="font-serif text-4xl text-gold-800 font-medium">19:00</p>
+                        <p class="font-sans text-sm text-[#736854] mt-2 font-semibold">Кешкі дастарқан</p>
+                    </div>
+                    <div class="w-20 h-[2px] bg-gold-300 mt-8"></div>
+                </div>
+
+                <!-- Venue Location with navigation linking -->
+                <div class="glass-card-premium p-12 rounded-2xl text-center flex flex-col items-center justify-between min-h-[300px]">
+                    <div class="w-16 h-16 rounded-full bg-gold-100 flex items-center justify-center text-gold-600 mb-8 shadow-inner">
+                        <i class="fa-solid fa-map-location-dot text-3xl"></i>
+                    </div>
+                    <div>
+                        <span class="text-xs uppercase tracking-[0.25em] text-gold-500 font-sans block mb-4 font-bold">Өтетін орны</span>
+                        <p class="font-serif text-3xl text-gold-800 font-medium">“Gulsarai”</p>
+                        <p class="font-sans text-xs text-[#736854] mt-3 font-semibold leading-relaxed">Тараз қаласы,<br>Қаратау көшесі, 25А</p>
+                    </div>
+                    
+                    <!-- Action Location Button -->
+                    <a href="https://www.google.com/maps/search/?api=1&query=Gulsarai+Taraz+Karatau+25" target="_blank" class="mt-8 inline-flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-gold-700 to-gold-500 hover:from-gold-800 hover:to-gold-700 text-white font-sans text-xs uppercase tracking-wider rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform active:scale-95 cursor-pointer font-bold">
+                        <i class="fa-solid fa-map-location"></i>
+                        <span>Картадан көру</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAMILY CARD SEGMENT -->
+    <section class="py-32 px-4 text-center bg-gradient-to-t from-transparent via-gold-50/10 to-transparent relative z-10">
+        <div class="max-w-3xl mx-auto glass-luxury p-16 rounded-3xl border border-gold-300/30 relative shadow-2xl">
+            <!-- Elegant Top Kazakh Ornament header inside block -->
+            <div class="absolute -top-10 inset-x-0 flex justify-center pointer-events-none">
+                <div class="w-20 h-20 bg-[#FAF9F5] rounded-full border border-gold-300/30 flex items-center justify-center shadow-md">
+                    <svg class="w-12 h-12 text-gold-600 fill-current" viewBox="0 0 100 100">
+                        <path d="M50,15 C45,35 35,45 15,50 C35,55 45,65 50,85 C55,65 65,55 85,50 C65,45 55,35 50,15 Z"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Side corner ornaments for more Kazakh accent -->
+            <div class="absolute top-4 left-4 w-8 h-8 text-gold-500 opacity-30">
+                <svg viewBox="0 0 100 100" class="w-full h-full fill-current"><path d="M0,0 Q30,10 40,40 Q10,30 0,0" /></svg>
+            </div>
+            <div class="absolute top-4 right-4 w-8 h-8 text-gold-500 opacity-30 scale-x-[-1]">
+                <svg viewBox="0 0 100 100" class="w-full h-full fill-current"><path d="M0,0 Q30,10 40,40 Q10,30 0,0" /></svg>
+            </div>
+
+            <span class="text-xs uppercase tracking-[0.3em] text-gold-600 font-sans block mb-6 font-bold mt-4">ТОЙ ИЕЛЕРІ</span>
+            <h4 class="font-cursive text-7xl text-gold-600 my-6">Нұржан & Индира</h4>
+            <div class="w-24 h-[1.5px] bg-gold-300 mx-auto my-8"></div>
+            <p class="font-serif italic text-2xl text-[#6E6450] max-w-lg mx-auto leading-relaxed">
+                Сіздерді ұлы қуанышымызда ақ дастарханымызда асыға күтеміз!
+            </p>
+        </div>
+    </section>
+
+
+    <!-- CINEMATIC LUXURY FOOTER -->
+    <footer class="py-20 border-t border-gold-200/40 bg-[#FAF9F5] text-center px-4 relative z-10">
+        <div class="max-w-2xl mx-auto">
+            <div class="text-gold-500 mb-8 flex justify-center">
+                <svg class="w-16 h-16 fill-current animate-pulse" viewBox="0 0 100 100">
+                    <path d="M50,12 C42,32 32,42 12,50 C32,58 42,68 50,88 C58,68 68,58 88,50 C68,42 58,32 50,12 Z" />
+                    <circle cx="50" cy="50" r="6" fill="#FAF9F5"/>
+                </svg>
+            </div>
+            <p class="font-serif italic text-2xl text-gold-800 mb-4">«Батамен ел көгерер, жаңбырмен жер көгерер»</p>
+            <p class="font-sans text-[11px] uppercase tracking-[0.3em] text-[#8C8069] mt-10 font-bold">&copy; 2026 Салтанатты Шақыру. Барлық құқықтар қорғалған.</p>
+        </div>
+    </footer>
+</div>
+
+<!-- Celebratory Overlay Canvas for Automated Fireworks on Countdown Completion -->
+<canvas id="fireworks-canvas" class="fixed inset-0 pointer-events-none z-50 hidden"></canvas>
+
+<script>
+    
+    // Web Audio Synthesizer mimicking dynamic, festive Kazakh Dombra Küys (Strumming gallop)
+    let audioContext = null;
+    let musicPlaying = false;
+    let patternTimeouts = [];
+
+    // Brighter pentatonic frequencies for high-energy festive tune (Dombra tuning in fourths)
+    const dombraFrequencies = [
+        293.66, // D4 (Open String 1)
+        329.63, // E4
+        392.00, // G4 (Open String 2)
+        440.00, // A4
+        523.25, // C5
+        587.33, // D5 (Melody Peak)
+        659.25, // E5
+        783.99, // G5 (Bright Sparkle)
+        880.00  // A5
+    ];
+
+    // High-tempo, celebratory festive melody (gallop "Аттың жүрісі" rhythm typical of "Saryarka" küy)
+    const traditionalSheduler = [
+        { note: 3, length: 0.16, strum: true },
+        { note: 3, length: 0.16, strum: false },
+        { note: 5, length: 0.32, strum: true },
+        { note: 5, length: 0.16, strum: false },
+        { note: 6, length: 0.16, strum: true },
+        { note: 7, length: 0.32, strum: true },
+        { note: 6, length: 0.16, strum: false },
+        { note: 5, length: 0.16, strum: true },
+        { note: 3, length: 0.32, strum: true },
+        
+        { note: 5, length: 0.16, strum: true },
+        { note: 5, length: 0.16, strum: false },
+        { note: 6, length: 0.32, strum: true },
+        { note: 6, length: 0.16, strum: false },
+        { note: 7, length: 0.16, strum: true },
+        { note: 8, length: 0.32, strum: true },
+        { note: 7, length: 0.16, strum: false },
+        { note: 6, length: 0.16, strum: true },
+        { note: 5, length: 0.32, strum: true }
+    ];
+
+    let melodyStepIndex = 0;
+
+    // Advanced synth modeling double-stringed physical Dombra pluck
+    function triggerSingleDombraPluck(pitch, startTime, instrumentType = "triangle", duration = 0.4) {
+        if (!audioContext) return;
+
+        const osc = audioContext.createOscillator();
+        const gainNode = audioContext.createGain();
+        const filter = audioContext.createBiquadFilter();
+
+        osc.type = instrumentType;
+        osc.frequency.setValueAtTime(pitch, startTime);
+
+        // High-energy acoustic pluck envelope (sharp attack, fast decay/release)
+        gainNode.gain.setValueAtTime(0, startTime);
+        gainNode.gain.linearRampToValueAtTime(0.5, startTime + 0.004);
+        gainNode.gain.exponentialRampToValueAtTime(0.0001, startTime + duration);
+
+        // Acoustic bandpass simulating premium wooden body resonance
+        filter.type = "bandpass";
+        filter.frequency.setValueAtTime(500, startTime);
+        filter.Q.setValueAtTime(1.5, startTime);
+
+        osc.connect(filter);
+        filter.connect(gainNode);
+        gainNode.connect(audioContext.destination);
+
+        osc.start(startTime);
+        osc.stop(startTime + duration);
+    }
+
+    // Play double-stringed strum simulating authentic Kazakh folk performance
+    function triggerDombraStrum(noteIndex, startTime, isStrumDown, duration) {
+        const primaryPitch = dombraFrequencies[noteIndex];
+        // Dombra strings sound a perfect fourth or fifth apart. 
+        // Secondary string simulates open string resonance or harmony.
+        const secondaryPitch = primaryPitch * 0.75; 
+
+        // Play main melody string
+        triggerSingleDombraPluck(primaryPitch, startTime, "triangle", duration);
+
+        // Play companion string with a tiny delayed stroke to mimic physical finger sweep
+        const sweepDelay = isStrumDown ? 0.015 : 0.008;
+        triggerSingleDombraPluck(secondaryPitch, startTime + sweepDelay, "triangle", duration * 0.85);
+    }
+
+    function runMelodicSequence() {
+        if (!musicPlaying || !audioContext) return;
+
+        let now = audioContext.currentTime;
+        let melodyStep = traditionalSheduler[melodyStepIndex];
+
+        // Trigger dynamic Kazakh küy strum
+        triggerDombraStrum(melodyStep.note, now, melodyStep.strum, melodyStep.length);
+
+        // Occasional celebratory bass dynamic accompaniment
+        if (melodyStepIndex % 4 === 0) {
+            triggerSingleDombraPluck(dombraFrequencies[melodyStep.note] / 2, now, "sine", melodyStep.length * 2);
+        }
+
+        melodyStepIndex = (melodyStepIndex + 1) % traditionalSheduler.length;
+        
+        let timeoutId = setTimeout(runMelodicSequence, melodyStep.length * 1000);
+        patternTimeouts.push(timeoutId);
+    }
+
+    function toggleKazakhMusic() {
+        if (!audioContext) {
+            audioContext = new (window.AudioContext || window.webkitAudioContext)();
+        }
+
+        const button = document.getElementById('music-btn');
+        const icon = document.getElementById('music-icon');
+
+        if (musicPlaying) {
+            musicPlaying = false;
+            patternTimeouts.forEach(id => clearTimeout(id));
+            patternTimeouts = [];
+            icon.className = "fa-solid fa-music text-xl";
+            button.classList.remove('animate-spin');
+        } else {
+            if (audioContext.state === 'suspended') {
+                audioContext.resume();
+            }
+            musicPlaying = true;
+            melodyStepIndex = 0;
+            runMelodicSequence();
+            icon.className = "fa-solid fa-compact-disc text-xl";
+            button.classList.add('animate-spin');
+        }
+    }
+
+    document.getElementById('music-btn').addEventListener('click', toggleKazakhMusic);
+
+    function triggerGoldenOpeningSweep() {
+        if (!audioContext) {
+            audioContext = new (window.AudioContext || window.webkitAudioContext)();
+        }
+        if (audioContext.state === 'suspended') {
+            audioContext.resume();
+        }
+
+        let time = audioContext.currentTime;
+        // Sweeping celebratory golden harp küy effect
+        for (let i = 0; i < 18; i++) {
+            let delay = i * 0.05;
+            let pitch = 250 + (i * 80);
+            triggerSingleDombraPluck(pitch, time + delay, "sine", 0.6);
+        }
+    }
+
+
+    // CANVAS AMBIENT GOLD DUST PARTICLES
+    const canvas = document.getElementById('ambient-particles');
+    const ctx = canvas.getContext('2d');
+    let particlesList = [];
+
+    function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    class GoldDustParticle {
+        constructor(x, y, isBlast = false) {
+            this.x = x || Math.random() * canvas.width;
+            this.y = y || (isBlast ? canvas.height / 2 : canvas.height + 10);
+            this.size = Math.random() * 3 + 1;
+            this.speedX = isBlast ? (Math.random() - 0.5) * 8 : (Math.random() - 0.5) * 1.5;
+            this.speedY = isBlast ? (Math.random() - 0.5) * 8 - 2 : -Math.random() * 1.5 - 0.5;
+            this.alpha = 1;
+            this.decay = isBlast ? 0.015 : 0.003;
+            this.color = `rgba(${225 + Math.floor(Math.random() * 30)}, ${185 + Math.floor(Math.random() * 35)}, 70, `;
+        }
+        update() {
+            this.x += this.speedX;
+            this.y += this.speedY;
+            this.alpha -= this.decay;
+        }
+        draw() {
+            ctx.save();
+            ctx.globalAlpha = this.alpha;
+            ctx.shadowBlur = 10;
+            ctx.shadowColor = 'rgba(212, 175, 55, 0.6)';
+            ctx.fillStyle = this.color + this.alpha + ')';
+            ctx.beginPath();
+            ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.restore();
+        }
+    }
+
+    function spawnDustInterval() {
+        setInterval(() => {
+            if (particlesList.length < 80) {
+                particlesList.push(new GoldDustParticle());
+            }
+        }, 150);
+    }
+
+    function createOpeningSparkleBurst() {
+        for (let i = 0; i < 150; i++) {
+            particlesList.push(new GoldDustParticle(canvas.width / 2, canvas.height / 2, true));
+        }
+    }
+
+    function animationLoop() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        for (let i = particlesList.length - 1; i >= 0; i--) {
+            particlesList[i].update();
+            particlesList[i].draw();
+            if (particlesList[i].alpha <= 0) {
+                particlesList.splice(i, 1);
+            }
+        }
+        requestAnimationFrame(animationLoop);
+    }
+    
+    spawnDustInterval();
+    animationLoop();
+
+
+    // ENVELOPE OPENING ANIMATION MECHANICS
+    function openLuxuryEnvelope() {
+        const envelope = document.getElementById('envelope-body');
+        const intro = document.getElementById('intro-screen');
+        const content = document.getElementById('main-content');
+        const seal = document.getElementById('wax-seal');
+
+        // Play high-end audio sweep
+        triggerGoldenOpeningSweep();
+
+        // Animate seal separation
+        seal.style.transition = "transform 1.2s cubic-bezier(0.16, 1, 0.3, 1), opacity 1s ease";
+        seal.style.transform = "scale(0) rotate(240deg)";
+        seal.style.opacity = "0";
+
+        // Generate gold burst
+        createOpeningSparkleBurst();
+
+        // Smooth transition layout reveal
+        setTimeout(() => {
+            intro.classList.add('opacity-0', 'pointer-events-none');
+            content.classList.remove('hidden');
+            setTimeout(() => {
+                content.classList.add('opacity-100');
+            }, 100);
+
+            // Play music safely after user gesture complete
+            setTimeout(() => {
+                toggleKazakhMusic();
+            }, 500);
+        }, 1500);
+    }
+
+    function revealCelebrationNames() {
+        const details = document.getElementById('celebration-details');
+        if (details) {
+            details.scrollIntoView({ behavior: 'smooth' });
+        }
+    }
+
+    // REAL-TIME COUNTDOWN TIMER (Target: August 22, 2026 19:00:00 Asia/Almaty time)
+    const targetDate = new Date("August 22, 2026 19:00:00").getTime();
+
+    function updateTimer() {
+        const currentTimestamp = new Date().getTime();
+        const gap = targetDate - currentTimestamp;
+
+        if (gap < 0) {
+            document.getElementById('timer-hud').classList.add('hidden');
+            document.getElementById('started-announcement').classList.remove('hidden');
+            launchCelebrationFireworks();
+            return;
+        }
+
+        const dayMultiplier = 1000 * 60 * 60 * 24;
+        const hourMultiplier = 1000 * 60 * 60;
+        const minuteMultiplier = 1000 * 60;
+
+        const days = Math.floor(gap / dayMultiplier);
+        const hours = Math.floor((gap % dayMultiplier) / hourMultiplier);
+        const minutes = Math.floor((gap % hourMultiplier) / minuteMultiplier);
+        const seconds = Math.floor((gap % minuteMultiplier) / 1000);
+
+        document.getElementById('days-box').innerText = days < 10 ? '0' + days : days;
+        document.getElementById('hours-box').innerText = hours < 10 ? '0' + hours : hours;
+        document.getElementById('minutes-box').innerText = minutes < 10 ? '0' + minutes : minutes;
+        document.getElementById('seconds-box').innerText = seconds < 10 ? '0' + seconds : seconds;
+    }
+
+    setInterval(updateTimer, 1000);
+    updateTimer();
+
+    // FIREWORKS ON COUNTDOWN COMPLETE STATE
+    const fwCanvas = document.getElementById('fireworks-canvas');
+    const fwCtx = fwCanvas.getContext('2d');
+    let fwParticles = [];
+
+    function resizeFwCanvas() {
+        fwCanvas.width = window.innerWidth;
+        fwCanvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeFwCanvas);
+    resizeFwCanvas();
+
+    function launchCelebrationFireworks() {
+        fwCanvas.classList.remove('hidden');
+        setInterval(() => {
+            spawnFwBurst(Math.random() * fwCanvas.width, Math.random() * fwCanvas.height * 0.7);
+        }, 800);
+        runFireworksLoop();
+    }
+
+    function spawnFwBurst(x, y) {
+        const luxuryColors = ['#E3B743', '#d49b22', '#FCE7F3', '#E0F2FE', '#FAF5EC'];
+        const burstColor = luxuryColors[Math.floor(Math.random() * luxuryColors.length)];
+        for (let i = 0; i < 80; i++) {
+            fwParticles.push({
+                x: x,
+                y: y,
+                angle: Math.random() * Math.PI * 2,
+                velocity: Math.random() * 6 + 1.5,
+                alpha: 1,
+                decay: 0.012,
+                color: burstColor
+            });
+        }
+    }
+
+    function runFireworksLoop() {
+        fwCtx.clearRect(0, 0, fwCanvas.width, fwCanvas.height);
+        for (let i = fwParticles.length - 1; i >= 0; i--) {
+            let p = fwParticles[i];
+            p.x += Math.cos(p.angle) * p.velocity;
+            p.y += Math.sin(p.angle) * p.velocity + 0.3; // Gravity pull downward
+            p.alpha -= p.decay;
+
+            fwCtx.save();
+            fwCtx.globalAlpha = p.alpha;
+            fwCtx.fillStyle = p.color;
+            fwCtx.beginPath();
+            fwCtx.arc(p.x, p.y, 3, 0, Math.PI * 2);
+            fwCtx.fill();
+            fwCtx.restore();
+
+            if (p.alpha <= 0) {
+                fwParticles.splice(i, 1);
+            }
+        }
+        requestAnimationFrame(runFireworksLoop);
+    }
+</script>
+</body>
+</html>
